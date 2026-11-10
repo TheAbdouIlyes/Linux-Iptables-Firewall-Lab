@@ -52,7 +52,7 @@ Linux-Iptables-Firewall-Lab/
 │   ├── virtualbox-isolated-network.md
 │   ├── firewall-configuration.md
 │   └── observations.md
-├── results
+└── results
     └── iptables-lab-report.pdf
     
 ```
@@ -66,9 +66,7 @@ Linux-Iptables-Firewall-Lab/
 | [Lab Observations](documentation/observations.md) | Experimental results, Nmap scans, and analysis. |
 ## Practical Results
 
-The practical exercise, including screenshots, command execution, and testing results, is available in the following report:
-
-📄 [iptables-lab-report.pdf](results/iptables-lab-report.pdf)
+The practical exercise, including screenshots, command execution, and testing results, is available in the results folder
 
 
 
