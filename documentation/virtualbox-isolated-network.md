@@ -85,6 +85,13 @@ Navigate to **Settings → Network**.
 
 **Important:** Both virtual machines must use exactly the same internal network name: `CyberLab`.
 
+
+
+<img width="704" height="330" alt="image" src="https://github.com/user-attachments/assets/e7fff721-5a24-44ff-86db-a424ca1accfd" />
+
+<img width="702" height="338" alt="image" src="https://github.com/user-attachments/assets/26edc821-e880-4491-a1cd-a1f30eed304a" />
+
+
 ## 🌐 Step 3: Identify Network Interfaces
 
 Start both virtual machines.
